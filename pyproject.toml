@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=77.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "trpy-cevirici"
+version = "1.2.0"
+description = "Orijinal Python komutlarını engellemeden Türkçe + Python karışık kod çalıştıran ve çeviren kütüphane"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.8"
+authors = [
+    { name = "Alperen SAĞDIÇ" }
+]
+keywords = ["turkce", "python", "transpiler", "cevirici", "turkish", "trpy"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Natural Language :: Turkish",
+]
+
+[project.urls]
+Homepage = "https://github.com/alperen1627/pytr--cevirici"
+Repository = "https://github.com/alperen1627/pytr--cevirici"
+
+[project.scripts]
+trpy-cevirici = "trpy_cevirici.__main__:main"
+
+
+[tool.setuptools.packages.find]
+where = ["src"]
